@@ -1,0 +1,147 @@
+
+
+*{
+    margin: 0;padding: 0;box-sizing: border-box;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+body{
+    background-color: rgb(29, 35, 41);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    color: aliceblue;
+}
+.inputs{
+  
+    display: flex;
+    flex-direction: column;
+    width: 80%;
+    padding: 10px;
+    gap: 6px;
+}
+
+.upnamber{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+   flex-wrap: wrap;
+
+}
+
+#create,#searchCategory,#searchTitle,#total,#deleteAll,.delete,.update{
+      width: 100%;
+    border-radius: 30px;
+    padding: 5px 0px;
+    font-size: 20px;
+  background-color: rgb(69, 55, 83);
+  border:2px solid rgb(18, 18, 55);
+  color: aliceblue;
+  cursor: pointer;
+   transition: 0.6s;
+
+}
+#deleteAll{
+    width: 50%;
+    margin: auto;
+}
+
+#searchTitle,#searchCategory{
+      width: 40%;
+      padding: 9px 3px;
+
+}
+.serchs{
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  justify-content: space-evenly;
+}
+
+#total{background-color: #94112c;}
+input{
+    background-color: rgb(11, 21, 32);
+    padding: 6px;
+    border: none;
+   outline: none;
+   border-radius: 9px;
+  font-weight: 100px;
+   font-size: 17px; 
+   flex-wrap: wrap;
+   color: whitesmoke;
+   transition: 0.6s;
+}
+
+/* ?  hover  || focus*/
+input:focus{
+    scale: 1.1;
+    background-color: black;
+}
+
+button:hover{
+    letter-spacing: 1.6px;
+}
+
+#searchCategory:hover{
+  background-color: rgb(32, 29, 36);
+}
+
+#searchTitle:hover{
+  background-color: rgb(32, 29, 36);
+}
+
+/* !!! tabl */
+
+.up_tabl{
+  overflow-x: auto;
+  width: 100%;
+}
+
+table {
+  width: 100%;
+  text-align: center;
+  margin: 10px 0px;
+  min-width: 800px;
+  border-collapse: collapse;
+}
+
+
+
+
+table th {
+  text-transform: uppercase;
+}
+
+th,
+td {
+  padding: 5px;
+}
+
+#count,
+#category {
+  width: 100%;
+}
+
+#deleteall{
+  margin: 20px 0px;
+}
+
+.delete,.update{
+  background-color: #94112c;
+
+   font-size: 15px;
+ width: 70px;
+ font-weight: bold;
+}
+
+
+.delete:hover{
+  background-color: #4d0e1b;
+  
+}
+
+.update:hover{
+  background-color: #26ff00;
+  color: black;
+}
